@@ -1,0 +1,91 @@
+/* CSS for Sergey Brin site */
+
+/* page-level styles */
+body {
+font-family: Verdana, Helvetica, Arial, sans-serif;
+background-color: #eef2f7;
+line-height: 130%;
+padding: 15px;
+}
+
+/* paragraph styles */
+p {
+   font-size: small;
+   color: #222222;
+}
+
+/* tagline in italics */
+#tagline p {
+font-style: italic;
+font-family: Georgia, Times, serif;
+color: #555555;
+}
+
+li {
+font-size: small;
+}
+
+/* headings - all the same style */
+h1, h2, h3 {
+   font-family: "Trebuchet MS", Helvetica, Arial, sans-serif;
+   background-color: #1a4480;
+   color: white;
+   padding: 5px;
+}
+
+h1 { font-size: x-large; }
+
+h2 {
+font-size: medium;
+font-weight: normal;
+}
+
+/* link styles - LVHA order */
+a {
+   font-weight: bold;
+}
+a:link {
+   color: #1a4480;
+}
+a:visited {
+   color: gray;
+}
+a:hover {
+   text-decoration: none;
+   color: white;
+   background-color: #1a4480;
+}
+a:active {
+   color: aqua;
+   background-color: #1a4480;
+}
+
+/* take the underline off nav links */
+#navigation a {
+text-decoration: none;
+}
+
+/* highlight class for important terms */
+.fun {
+color: #b33b00;
+font-family: Georgia, Times, serif;
+letter-spacing: 0.05em;
+}
+
+blockquote {
+font-style: italic;
+color: #333333;
+border-left: 4px solid #1a4480;
+margin-left: 20px;
+padding-left: 15px;
+}
+
+em {
+text-transform: uppercase;
+}
+
+.caption {
+font-style: italic;
+font-size: small;
+color: #555555;
+}
